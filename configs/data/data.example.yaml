@@ -1,0 +1,10 @@
+path: /path/to/your/dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: ground
+  1: safebelt
+  2: offground
+  3: red_armband

@@ -1,0 +1,21 @@
+model: ../model/yolo11-wavelet-shallow.yaml
+data: ../data/data.example.yaml
+weights: yolo11n.pt
+
+imgsz: 640
+epochs: 200
+batch: 16
+workers: 4
+device: "0"
+optimizer: SGD
+close_mosaic: 10
+cache: false
+amp: true
+patience: 50
+
+project: runs/wavelet
+name: tianchi_power_wavelet_shallow_only
+exist_ok: true
+
+mscr_cls: 0.0
+mscr_box: 0.0

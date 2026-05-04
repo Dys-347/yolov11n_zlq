@@ -1,0 +1,24 @@
+model: ../model/yolo11-wavelet-shallow.yaml
+data: ../data/data.example.yaml
+weights: yolo11n.pt
+
+imgsz: 640
+epochs: 200
+batch: 64
+workers: 4
+device: "0"
+optimizer: SGD
+close_mosaic: 10
+cache: false
+amp: true
+patience: 200
+
+project: runs/formal
+name: tianchi_power_wavelet_tinyassign_gtmscr_formal_b64
+exist_ok: true
+
+mscr_cls: 0.5
+mscr_box: 0.1
+tiny_assign: 1.0
+tiny_area_thr: 0.003
+tiny_topk: 6
